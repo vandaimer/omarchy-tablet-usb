@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "id": "vandaimer.tablet-usb",
+  "id": "tablet-usb",
   "name": "Tablet USB",
   "version": "0.3.0",
-  "author": "vandaimer",
   "description": "Use AVNC and WayVNC for a second monitor over USB ADB",
   "kinds": ["bar-widget"],
   "entryPoints": {"barWidget": "Tablet.qml"},

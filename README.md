@@ -1,4 +1,4 @@
-# Omarchy Tablet USB
+# Tablet USB
 
 Use an Android tablet as a second monitor for Omarchy over a USB data cable.
 The bar button creates a virtual Hyprland display and opens it in AVNC through
@@ -16,8 +16,10 @@ your computer's keyboard and mouse.
 
 ## Install
 
+Run the command below and paste this repository's HTTPS clone URL when prompted.
+
 ```sh
-omarchy plugin add https://github.com/vandaimer/omarchy-tablet-usb.git --enable
+omarchy plugin add --enable
 ```
 
 Connect the unlocked tablet, click the tablet icon in the bar and select
@@ -35,7 +37,7 @@ the virtual display to close, then run the following command and confirm
 the removal.
 
 ```sh
-omarchy plugin remove vandaimer.tablet-usb
+omarchy plugin remove tablet-usb
 ```
 
 This removes the plugin from Omarchy. If you linked a development checkout,

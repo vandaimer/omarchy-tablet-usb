@@ -4,7 +4,7 @@ import qs.Ui
 
 BarWidget {
   id: root
-  moduleName: "vandaimer.tablet-usb"
+  moduleName: "tablet-usb"
   implicitWidth: button.implicitWidth
   implicitHeight: button.implicitHeight
   Translations { id: strings; directory: Qt.resolvedUrl("i18n") }
@@ -14,6 +14,6 @@ BarWidget {
     bar: root.bar
     text: "󰓶"
     tooltipText: strings.t("tooltip")
-    onPressed: root.bar.run("python3 ~/.config/omarchy/plugins/vandaimer.tablet-usb/tablet.py")
+    onPressed: root.bar.run("python3 ~/.config/omarchy/plugins/" + root.moduleName + "/tablet.py")
   }
 }
