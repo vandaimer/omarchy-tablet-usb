@@ -5,6 +5,8 @@ The bar button creates a virtual Hyprland display and opens it in AVNC through
 an ADB reverse tunnel. You can move windows onto the tablet and keep using
 your computer's keyboard and mouse.
 
+![Illustration of an Omarchy laptop connected by USB to an Android tablet showing a second desktop](preview.png)
+
 ## Requirements
 
 - Omarchy with Hyprland, shell plugins and Python 3.
@@ -25,6 +27,20 @@ computer using pacman and asks for administrator authorization.
 Click the icon again to disconnect, close the AVNC connection or unplug
 the cable. The plugin stops its WayVNC process, removes its ADB tunnel
 and removes the virtual display.
+
+## Uninstall
+
+Disconnect the tablet from the bar menu or unplug the USB cable. Wait for
+the virtual display to close, then run the following command and confirm
+the removal.
+
+```sh
+omarchy plugin remove vandaimer.tablet-usb
+```
+
+This removes the plugin from Omarchy. If you linked a development checkout,
+Omarchy removes only the symlink and keeps the checkout. WayVNC, ADB and
+AVNC remain installed.
 
 ## How it works
 
@@ -55,3 +71,7 @@ omarchy plugin validate "$PWD"
 
 The tests simulate device selection, connection and cleanup. To check the
 full display path, connect a real tablet and move a window to `TABLET-USB`.
+
+## License
+
+[MIT](LICENSE)
